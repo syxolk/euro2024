@@ -38,7 +38,7 @@
     "datatables.net-bs5": "^2.3.8",
     "express": "^5.2.1",
     "express-session": "^1.18.2",
-    "hbs": "^4.2.1",
+    "hbs": "^4.4.0",
     "helmet": "^4.6.0",
     "i18next": "^23.11.5",
     "i18next-http-middleware": "^3.9.7",
